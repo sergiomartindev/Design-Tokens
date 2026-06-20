@@ -1,0 +1,21 @@
+{
+  "semantic": {
+    "color": {
+      "bg": {
+        "canvas": { "$value": "{global.color.gray.950}", "$type": "color" },
+        "card": { "$value": "{global.color.gray.900}", "$type": "color" }
+      },
+      "text": {
+        "primary": { "$value": "{global.color.white}", "$type": "color" },
+        "secondary": { "$value": "{global.color.gray.100}", "$type": "color" }
+      },
+      "border": {
+        "subtle": { "$value": "{global.color.gray.800}", "$type": "color" }
+      },
+      "brand": {
+        "main": { "$value": "{global.color.blue.500}", "$type": "color" },
+        "hover": { "$value": "{global.color.blue.600}", "$type": "color" }
+      }
+    }
+  }
+}

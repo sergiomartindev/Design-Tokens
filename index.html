@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Tokens Demo</title>
+  
+  <!-- First, we import the compiled stylesheets -->
+  <link rel="stylesheet" href="./build/css/theme.css">
+  <link rel="stylesheet" href="./build/css/theme-light.css">
+  <link rel="stylesheet" href="./build/css/theme-dark.css">
+  
+  <!-- Finally, we import our base and component styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="app-header">
+    <div class="logo">
+      <span class="logo-symbol">⬥</span> Design Tokens Demo
+    </div>
+    <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+      <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+
+      <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+    </button>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <h1>Design Tokens Demo</h1>
+      <p class="subtitle">This card and the whole UI have been built using CSS variables that have been compiled using <strong>Style Dictionary</strong>, based on a W3C standard JSON.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-badge">Lorem</div>
+      <div class="card-content">
+        <h2 class="card-title">Lorem ipsum dolor</h2>
+        <p class="card-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem maxime nisi beatae laborum reiciendis! Voluptates quos rerum, similique fuga modi porro adipisci non nisi. Odit magni aut dolorum modi qui.</p>
+        
+        <div class="card-meta">
+          <span class="meta-item">Lorem ipsum dolor</span>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-primary">Lorem ipsum</button>
+        <button class="btn btn-secondary">Odit magni</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+
+    btn.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+    });
+  </script>
+</body>
+</html>

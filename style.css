@@ -1,0 +1,205 @@
+/* reset & base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--semantic-color-bg-canvas);
+  color: var(--semantic-color-text-primary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* App Header */
+.app-header {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--global-spacing-md) var(--global-spacing-lg);
+  border-bottom: 1px solid var(--semantic-color-border-subtle);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: var(--global-spacing-xs);
+  color: var(--semantic-color-brand-main);
+}
+
+.logo-symbol {
+  font-size: 1.5rem;
+}
+
+/* Theme Button */
+.theme-btn {
+  background: var(--semantic-color-bg-card);
+  border: 1px solid var(--semantic-color-border-subtle);
+  color: var(--semantic-color-text-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--global-radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--semantic-color-brand-main);
+  transform: scale(1.05);
+}
+
+.theme-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Toggle visibility of sun/moon icons based on theme */
+html[data-theme="light"] .moon-icon { display: block; }
+html[data-theme="light"] .sun-icon { display: none; }
+html[data-theme="dark"] .moon-icon { display: none; }
+html[data-theme="dark"] .sun-icon { display: block; }
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: var(--global-spacing-xl) var(--global-spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--global-spacing-xl);
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: var(--global-spacing-sm);
+  background: linear-gradient(135deg, var(--semantic-color-brand-main), #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: var(--semantic-color-text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Card Component styled entirely via Design Tokens */
+.card {
+  background-color: var(--semantic-color-bg-card);
+  border: 1px solid var(--semantic-color-border-subtle);
+  border-radius: var(--global-radius-lg);
+  padding: var(--global-spacing-xl);
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+html[data-theme="dark"] .card {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--semantic-color-brand-main);
+}
+
+.card-badge {
+  position: absolute;
+  top: var(--global-spacing-md);
+  right: var(--global-spacing-md);
+  background-color: var(--global-color-blue-50);
+  color: var(--global-color-blue-600);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: var(--global-spacing-xs) var(--global-spacing-sm);
+  border-radius: var(--global-radius-full);
+}
+
+html[data-theme="dark"] .card-badge {
+  background-color: var(--global-color-blue-600);
+  color: var(--global-color-blue-50);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: var(--global-spacing-sm);
+  color: var(--semantic-color-text-primary);
+}
+
+.card-desc {
+  font-size: 0.95rem;
+  color: var(--semantic-color-text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--global-spacing-lg);
+}
+
+.card-meta {
+  border-top: 1px solid var(--semantic-color-border-subtle);
+  padding-top: var(--global-spacing-md);
+  margin-bottom: var(--global-spacing-lg);
+}
+
+.meta-item {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--semantic-color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-actions {
+  display: flex;
+  gap: var(--global-spacing-md);
+}
+
+/* Buttons using tokens */
+.btn {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: var(--global-spacing-sm) var(--global-spacing-md);
+  border-radius: var(--global-radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--semantic-color-brand-main);
+  color: var(--global-color-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--semantic-color-brand-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--semantic-color-border-subtle);
+  color: var(--semantic-color-text-primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--semantic-color-border-subtle);
+}

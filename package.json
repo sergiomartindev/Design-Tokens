@@ -1,0 +1,15 @@
+{
+  "name": "design-tokens-demo",
+  "version": "1.0.0",
+  "description": "Demo interactiva de Design Tokens compilados con Style Dictionary",
+  "main": "build.js",
+  "type": "module",
+  "scripts": {
+    "build-tokens": "node build.js"
+  },
+  "author": "Sergio Martín <sergiomartin.dev@outlook.com",
+  "license": "ISC",
+  "dependencies": {
+    "style-dictionary": "^4.0.0"
+  }
+}

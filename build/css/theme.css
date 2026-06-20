@@ -1,0 +1,26 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --global-color-blue-50: #eff6ff;
+  --global-color-blue-500: #3b82f6;
+  --global-color-blue-600: #2563eb;
+  --global-color-gray-50: #f9fafb;
+  --global-color-gray-100: #f3f4f6;
+  --global-color-gray-200: #e5e7eb;
+  --global-color-gray-800: #1f2937;
+  --global-color-gray-900: #111827;
+  --global-color-gray-950: #030712;
+  --global-color-white: #ffffff;
+  --global-color-black: #000000;
+  --global-spacing-xs: 4px;
+  --global-spacing-sm: 8px;
+  --global-spacing-md: 16px;
+  --global-spacing-lg: 24px;
+  --global-spacing-xl: 32px;
+  --global-radius-sm: 4px;
+  --global-radius-md: 8px;
+  --global-radius-lg: 16px;
+  --global-radius-full: 9999px;
+}
